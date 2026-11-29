@@ -165,7 +165,7 @@
     transform: rotate(90deg);
 }
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 1020px) {
     .mainBanner {
         grid-template-columns: 100%;
         grid-auto-rows: auto; 
@@ -192,6 +192,12 @@
     .bannerBtns {
         width: 100%; 
     }
+    }
+}
+
+@media (width < 600px) {
+    .mainBannerBtns{
+        flex-direction: column;
     }
 }
 
@@ -259,6 +265,16 @@
     width: 20px;
 }
 
+.ShopTitles h1 a{
+    color: white;
+    transition: all 0.3s ease-in;
+}
+.ShopTitles h1 a:hover{
+    color: #e60026;
+    text-shadow: 0 0 10px #e60026;
+}
+
+
 /* shopping Cards  */
 .shoppingCards{
     display: grid;
@@ -266,6 +282,9 @@
     grid-auto-rows: 500px;
     width: 100%;
     max-width: 100%;
+    margin-top: 50px;
+    gap: 5px;
+    padding: 10px;
 }.electicGuitar{
     background-image: url("../assets/images/shoppingCards-guitar.jpg");
 }.Bass{
@@ -277,28 +296,32 @@
 }
 
 .Cards{
-    background-position: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
     background-size: cover;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    overflow: hidden;
-    text-align: left;
+    background-position: center;
+    transition: all 0.3s ease-in-out;
+    border: 1px solid transparent;
 }
 
+.Cards:hover{
+    box-shadow: 0 0 20px #e60026;
+    border: 1px solid #e60026;
+}
 
 .shoppingCardLinks{
     display: flex;
     justify-content:flex-end;
-    align-items: flex-start;
     flex-direction: column;
     padding: 20px;
     width: 100%;
+    height: 100%;
 }
 
 .shoppingCardLinks h6{
     color: #e60026;
-    font-size: 10px;
+    font-size: 14px;
     font-family: 'texts';
 }
 .shoppingCardLinks h1{
@@ -317,7 +340,7 @@
 }
 
 
-@media screen and (width < 900px) {
+@media screen and (width < 1020px) {
     .shoppingCategory {
         flex-direction: column;
         align-items: flex-start;
@@ -341,11 +364,12 @@
     }
 }
 
-@media (width < 550px) {
+@media (width < 600px) {
     .shoppingCards {
         grid-template-columns: 1fr;
         grid-auto-rows: 350px;
     }
+
 }
 
 /* sound lab section */
