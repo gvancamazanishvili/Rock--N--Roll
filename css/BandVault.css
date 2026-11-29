@@ -182,3 +182,223 @@
         color: #e60026;
     }
 }
+
+
+/* Tablet / Small Desktop — 1200px and below */
+@media (max-width: 1200px) {
+    .BandTitles {
+        height: 100%;
+
+        .vault-title {
+            font-size: 105px;
+        }
+
+        .vault-subtitle {
+            width: 480px;
+        }
+    }
+
+    .band-cards {
+        grid-auto-rows: auto;
+        gap: 30px;
+        padding: 24px;
+    }
+
+    .card {
+        grid-template-columns: 1.4fr 1fr;
+    }
+
+    .left {
+        grid-column: span 1;
+    }
+
+    .title-section {
+        .card-number {
+            font-size: 110px;
+        }
+    }
+
+    .band-titles {
+        h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+    }
+
+    .bio {
+        width: 100%;
+        letter-spacing: 1px;
+    }
+
+    .right {
+        padding: 24px;
+
+        .hits-list li {
+            width: 100%;
+            min-width: 220px;
+        }
+    }
+}
+
+/* Tablet Portrait — 1020px and below */
+@media (max-width: 1020px) {
+    .BandVaultBanner {
+        height: 340px;
+    }
+
+    .BandTitles {
+        padding: 24px;
+
+        .vault-title {
+            font-size: 80px;
+        }
+
+        .vault-subtitle {
+            width: 100%;
+            max-width: 420px;
+            font-size: 15px;
+        }
+    }
+
+    .card {
+        grid-template-columns: 1fr;
+        border-left: 1px solid rgba(54, 54, 54, 0.651);
+        border-top: 3px solid rgba(54, 54, 54, 0.651);
+    }
+
+    .card:hover {
+        border-left: 1px solid rgba(54, 54, 54, 0.651);
+        border-top: 3px solid #e60026;
+    }
+
+    .left {
+        grid-column: span 1;
+    }
+
+    .title-section {
+        .card-number {
+            font-size: 84px;
+        }
+    }
+
+    .band-titles {
+        line-height: 38px;
+
+        h2 {
+            font-size: 32px;
+            transform: scaleY(1.35);
+            margin-bottom: 14px;
+        }
+    }
+
+    .right {
+        border-left: none;
+        border-top: 1px solid rgba(54, 54, 54, 0.651);
+        padding: 20px;
+
+        .hits-list {
+            width: 100%;
+        }
+
+        .hits-list li {
+            width: 100%;
+            min-width: 0;
+        }
+    }
+}
+
+/* Mobile — 600px and below */
+@media (max-width: 600px) {
+    .BandVaultBanner {
+        height: 280px;
+    }
+
+    .BandTitles {
+        padding: 18px;
+
+        .vault-eyebrow {
+            font-size: 11px;
+            margin-bottom: 6px;
+        }
+
+        .vault-title {
+            font-size: 48px;
+            line-height: 1;
+        }
+
+        .vault-subtitle {
+            max-width: 100%;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+    }
+
+    .band-cards {
+        gap: 20px;
+        padding: 16px;
+    }
+
+    .card {
+        border-radius: 14px;
+    }
+
+    .left {
+        padding: 16px;
+    }
+
+    .title-section {
+        gap: 10px;
+
+        .card-number {
+            font-size: 52px;
+        }
+    }
+
+    .band-titles {
+        line-height: 28px;
+
+        p {
+            font-size: 12px;
+        }
+
+        h2 {
+            font-size: 24px;
+            letter-spacing: 1.5px;
+            transform: scaleY(1.25);
+            margin-bottom: 10px;
+        }
+    }
+
+    .bio {
+        font-size: 13px;
+        line-height: 21px;
+        letter-spacing: 0.5px;
+    }
+
+    .lineup {
+        font-size: 13px;
+        margin-top: 14px;
+    }
+
+    .right {
+        padding: 16px;
+
+        .hits-list li {
+            height: 40px;
+            padding: 8px;
+            gap: 8px;
+        }
+
+        .hits-list li:hover {
+            transform: translateX(4px);
+        }
+
+        .song {
+            font-size: 13px;
+        }
+
+        .year {
+            font-size: 12px;
+        }
+    }
+}
