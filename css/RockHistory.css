@@ -113,7 +113,6 @@
     font-weight: 800;
     font-family: 'BannerName';
     line-height: 65px;
-    letter-spacing: 8px;
     transition: all 0.3s ease-in-out;
 }
 
@@ -128,7 +127,8 @@
 
 .rightline-3{
     transform: scale(1.1) rotate(-2deg);
-    color: #ff002b;
+    color: #e60026 ;
+    text-shadow: 0 0 5px #000;
     -webkit-text-stroke: 0.3px black;
 }
 
@@ -254,4 +254,236 @@
     .rightline-1 {
         font-size: 90px;
     }
+}
+
+
+/* the grid section Title and cards */
+
+.TimelineContainerTitles{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 30px;   
+    
+    h6{
+        color: #e60026;
+        font-family: 'texts';
+        font-size: 20px;
+        font-weight: 400;
+        text-shadow: 0 0 5px #e60026;
+    }
+    h1{
+        font-weight: 800;
+        font-family: 'BannerName';
+        font-size: 80px; 
+        letter-spacing: 5px;
+    }
+}
+
+.timeline{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 400px;
+    color: white;
+    padding: 30px 30px 160px;
+    grid-gap: 30px;
+}
+
+/* Card Styles Individual */
+.year{
+    color: #e60026;
+    font-size: 70px;
+    font-family: 'BannerName';
+    font-weight: 800;
+}
+
+
+.card{
+    background-color: #0b0b0b;
+    height: 300px;
+    border: 1px solid #48484897;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+    transition: all 0.3s ease-in;
+    
+
+    .eyebrow{
+        color: #666666;
+        font-family: 'buttons';
+        font-weight: 600;
+        font-size: 12px;
+        letter-spacing: 2px;
+        margin: 20px 0 10px 0;
+    }
+    .title{
+        font-family: 'BannerName';
+        font-size: 40px;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+    }
+
+    .description{
+        color: #666666;
+        font-family: 'texts';
+        font-weight: 600;
+        width: 550px;
+        font-size: 18px;
+        margin-bottom: 45px;
+    }
+    .key-gear{
+        color: #e60026;
+        font-family: 'texts';
+        font-weight: 300;
+        font-size: 13px;
+    }
+}
+
+.card:hover{
+    border: 1px solid #e60026;
+    box-shadow: 0 0 20px #e60026;
+    transform: scale(1.005);
+}
+
+.timeline-item:nth-child(even){
+    transform: translateY(145px);
+}
+/* Large tablet / small desktop (1200px and below) */
+@media (max-width: 1200px) {
+.TimelineContainerTitles {
+    padding: 24px;
+
+h1 {
+    font-size: 64px;
+    letter-spacing: 4px;
+    }
+}
+
+.timeline {
+    padding: 24px 24px 140px;
+    grid-gap: 24px;
+    grid-auto-rows: auto;
+}
+
+.year {
+    font-size: 56px;
+}
+
+.card {
+    height: auto;
+    min-height: 280px;
+
+.title {
+    font-size: 32px;
+    letter-spacing: 2px;
+    }
+
+.description {
+    width: 100%;
+    max-width: 440px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    }
+}
+
+.timeline-item:nth-child(even) {
+    transform: translateY(110px);
+}
+}
+
+/* Tablet (1020px and below) */
+@media (max-width: 1020px) {
+.TimelineContainerTitles {
+    padding: 20px;
+
+h6 {
+    font-size: 18px;
+    }
+
+h1 {
+    font-size: 52px;
+    letter-spacing: 3px;
+    }
+}
+
+.timeline {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    padding: 20px 20px 80px;
+    grid-gap: 28px;
+}
+
+.year {
+    font-size: 48px;
+}
+
+.card {
+    height: auto;
+    min-height: 240px;
+    padding: 18px;
+
+.title {
+    font-size: 28px;
+    }
+
+.description {
+    width: 100%;
+    max-width: none;
+    font-size: 16px;
+    margin-bottom: 24px;
+    }
+}
+.timeline-item:nth-child(even) {
+    transform: none;
+}
+}
+
+/* Mobile (600px and below) */
+@media (max-width: 600px) {
+.TimelineContainerTitles {
+    padding: 16px;
+
+h6 {
+        font-size: 15px;
+    }
+
+h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    }
+}
+
+.timeline {
+    padding: 16px 16px 60px;
+    grid-gap: 20px;
+}
+
+.year {
+    font-size: 38px;
+}
+
+.card {
+    padding: 16px;
+    min-height: auto;
+
+.eyebrow {
+    font-size: 11px;
+    margin: 12px 0 8px 0;
+    }
+
+.title {
+    font-size: 24px;
+    letter-spacing: 1.5px;
+    }
+
+.description {
+    font-size: 15px;
+    margin-bottom: 20px;
+    }
+
+.key-gear {
+        font-size: 12px;
+    }
+}
 }
