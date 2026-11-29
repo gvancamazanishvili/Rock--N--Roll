@@ -119,7 +119,7 @@
 
 .rightline-1{
     font-size: 140px;
-    transform: rotate(2deg);
+    transform: rotate(-2deg);
 }
 .rightline-2{
     color: white;
