@@ -1,0 +1,842 @@
+/* left side of the Banner */
+.left{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 10px;
+    background: radial-gradient(circle at 10% 130%, rgba(145, 0, 24, 0.537) 0%, rgba(0, 0, 0, 1) 80%);
+
+    .smallTitle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: rgb(148, 148, 148);
+        font-family: 'texts';
+        font-size: 13px;
+
+    }
+    h1{
+        display: flex;
+        flex-direction: column;
+        color: white;
+        font-size: 200px;
+        line-height: 140px;
+        font-family: 'BannerName';
+        letter-spacing: 3px;
+        text-shadow: 0 0 5px #08080890;
+        margin-left: 10px;
+    }
+    .line-3{
+        color: #e60026;
+        text-shadow: 0 0 10px #e60026;
+    }
+
+    .subtitle{
+        color: #717171;
+        font-family: 'texts';
+        font-weight: 600;
+        margin: 10px    ;
+    }
+}
+
+.leftList{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid #4b4b4b;
+    padding: 10px;
+
+    .leftLi{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-family: 'buttons'; 
+        color: #656565;
+        font-size: 12px;
+
+        span{
+            color: #e60026;
+            font-weight: 800;
+        }
+
+    }
+}
+
+
+
+/* right side of the Banner */
+.SoundLabBanner{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 600px;
+}
+
+.right{
+    background-image: url('../assets/images/ampBanner.jpg');
+    background-position: bottom;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    
+    .Circle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+    }
+    .BigCircle{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 500px;
+        height: 500px;
+        border: 2px solid #e60026;
+        border-radius: 50%;
+        transition: all 0.3s ease-in-out;
+    }    
+    .smallCircle{
+        width: 300px;
+        height: 300px;
+        border: 2px solid #e60026;
+        border-radius: 50%;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .target{
+        position: relative;
+        display: flex;
+        align-items: center;
+        top: 50%;
+        .X{
+            width: 600px;
+            height: auto;
+            border: 1px solid #e60026;
+            position: absolute;
+            right: -150px;
+        }
+        .Y{
+            width: 600px;
+            height: auto;
+            border: 1px solid #e60026;
+            position: absolute;
+            transform: rotate(90deg);
+            right: -50%;
+        }
+    }
+    
+}
+.inputLevel{
+    background-color: #080808;
+    border: 1px solid #3f3f3fc7;
+    width: 150px;
+    height: 70px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    flex-direction: column;
+    padding: 10px;
+    position: absolute;
+    bottom: 24px;
+    right: 24px; 
+    z-index: 2;
+
+    h3{
+        color: #717171;
+        font-family: 'texts';
+        font-size: 13px;
+    }
+    h1{
+        color: #e60026;
+        font-family: 'BannerName';
+
+    }
+}
+.right:hover{
+    .BigCircle{
+        transform: scale(1.1);
+    }
+    .smallCircle{
+        transform: scale(0.8);
+    }
+    
+}
+
+/* Banner media */
+@media (max-width: 1200px) {
+    .left {
+        h1 {
+            font-size: 150px;
+            line-height: 110px;
+        }
+    }
+
+    .right {
+        .BigCircle {
+            width: 400px;
+            height: 400px;
+            position: relative;
+        }
+
+        .smallCircle {
+            width: 240px;
+            height: 240px;
+        }
+
+        .target {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            position: absolute;
+
+            .X, .Y {
+                width: 480px;
+                right: auto;
+                left: 50%;
+                top: 50%;
+            }
+            .X {
+                transform: translate(-50%, -50%);
+            }
+            .Y {
+                transform: translate(-50%, -50%) rotate(90deg);
+            }
+        }
+    }
+}
+
+@media (max-width: 1020px) {
+    .SoundLabBanner {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+    }
+
+    .left {
+        min-height: 500px;
+        padding: 20px;
+
+        h1 {
+            font-size: 130px;
+            line-height: 95px;
+            margin: 20px 0 20px 10px;
+        }
+    }
+
+    .right {
+        height: 550px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .Circle {
+            margin-top: 0;
+        }
+
+        .BigCircle {
+            width: 380px;
+            height: 380px;
+        }
+
+        .smallCircle {
+            width: 220px;
+            height: 220px;
+        }
+
+        .target {
+            .X, .Y {
+                width: 450px;
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .left {
+        min-height: 420px;
+        padding: 15px;
+
+        h1 {
+            font-size: 80px;
+            line-height: 62px;
+            letter-spacing: 1px;
+            margin-left: 0;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+    }
+
+    .leftList {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+
+        .leftLi {
+            font-size: 11px;
+            gap: 6px;
+        }
+    }
+
+    .right {
+        height: 400px;
+
+        .BigCircle {
+            width: 260px;
+            height: 260px;
+        }
+
+        .smallCircle {
+            width: 150px;
+            height: 150px;
+        }
+
+        .target {
+            .X, .Y {
+                width: 310px;
+            }
+        }
+    }
+
+    .inputLevel {
+        width: 120px;
+        height: 60px;
+        bottom: 15px;
+        right: 15px;
+        padding: 8px;
+
+        h3 {
+            font-size: 11px;
+        }
+
+        h1 {
+            font-size: 20px;
+        }
+    }
+}
+
+
+/* Pedal order section */
+.pedalOrder{
+    padding: 30px;
+}
+
+.pedalOrderTiltes{
+    flex-direction: column;
+    display: flex;
+    margin-top: 40px;
+    border-bottom: 1px solid #717171;
+    padding: 40px;
+
+    h3{
+        color: #e60026;
+        font-family: "texts";
+        text-shadow: 0 0 10px #e60026;
+        margin-bottom: 10px;
+    }
+    h1{
+        font-family: "BannerName";
+        font-size: 70px;
+        letter-spacing: 3px;
+        color: white;
+    }
+    p{
+        color: #adadad;
+        font-family: 'buttons';
+        font-size: 13px;
+    }
+}
+
+.pedalCards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    grid-gap: 20px;
+    padding: 30px;
+
+    .cards{
+        background-color: #161616;
+        border: 1px solid transparent;
+        border-top: 4px solid transparent;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: start;
+        flex-direction: column;
+        padding: 20px;
+        transition: all 0.3s ease-in-out;
+
+        h1{
+            font-family: 'buttons';
+            color: #868686;
+        }
+        p{
+            color: white;
+            font-weight: 800;
+            font-family: 'BannerName';
+            font-size: 30px;
+            letter-spacing: 3px;
+        }
+        span{
+            color: #868686;
+            font-weight: 400;
+            font-family: 'texts';
+        }
+    }
+}
+
+.cards:hover{
+    border: 1px solid #e60026;
+    border-top: 4px solid #e60026;
+    box-shadow: 0 0 20px #e60026;
+}   
+
+
+/* media for pedal section */
+@media (max-width: 1200px) {
+    .pedalOrderTiltes {
+        padding: 30px;
+
+        h1 {
+            font-size: 56px;
+        }
+    }
+
+    .pedalCards {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 210px;
+        padding: 20px;
+
+        .cards {
+            p {
+                font-size: 26px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1020px) {
+    .pedalOrder {
+        padding: 20px;
+    }
+
+    .pedalOrderTiltes {
+        margin-top: 20px;
+        padding: 25px;
+
+        h1 {
+            font-size: 48px;
+            letter-spacing: 2px;
+        }
+    }
+
+    .pedalCards {
+        grid-gap: 16px;
+        padding: 20px 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .pedalOrder {
+        padding: 12px;
+    }
+
+    .pedalOrderTiltes {
+        margin-top: 10px;
+        padding: 20px 12px;
+
+        h1 {
+            font-size: 36px;
+            letter-spacing: 1.5px;
+        }
+
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .pedalCards {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        grid-gap: 14px;
+        padding: 16px 8px;
+
+        .cards {
+            padding: 18px;
+            gap: 8px;
+
+            p {
+                font-size: 22px;
+                letter-spacing: 2px;
+            }
+
+            span {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+/* Amp Tuning */
+.AmpTuning{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;    
+    td, th{
+        text-align: left;
+        padding: 0 0 10px 20px;
+    }
+}
+
+.AmpTuningTitles{
+    flex-direction: column;
+    display: flex;
+    margin-top: 40px;
+    border-bottom: 1px solid #717171;
+    padding: 40px;
+    width: 100%;
+    
+    h3{
+        color: #e60026;
+        font-family: "texts";
+        text-shadow: 0 0 10px #e60026;
+        margin-bottom: 10px;
+    }
+    h1{
+        font-family: "BannerName";
+        font-size: 70px;
+        letter-spacing: 3px;
+        color: white;
+    }
+    p{
+        color: #adadad;
+        font-family: 'buttons';
+        font-size: 13px;
+    }
+}
+
+.table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ampTuning{
+    background-color: #161616;
+    width: calc(100% - 40px);
+    height: 300px;
+    margin: 20px;
+    border-radius: 10px;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+.tableHeaders th{
+    padding: 20px;
+    color: #717171;
+    font-family: 'texts';
+    font-weight: 800;
+}
+tbody tr{
+    transition: all 0.3s ease-in-out;
+}
+
+tbody tr:hover{
+    background-color: #2b1418;
+}
+
+
+.names{
+    font-family: 'BannerName';
+    color: white;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.numbers{
+    color: #9a9a9a;
+    font-weight: 600;
+    font-family: 'buttons';
+}
+
+
+.ampTuning thead tr,
+.ampTuning tbody tr:not(:last-child) {
+    border-bottom: 1px solid#262626;
+}
+.tip{
+    color: #9e9e9ec4;
+    margin: 20px;
+    font-weight: 300;
+    font-family: 'texts';
+}
+
+
+/* Drum Setup */
+.DrumSetUp{
+    padding: 10px;
+}
+
+
+.DrumSetUpTitles{
+    flex-direction: column;
+    display: flex;
+    margin-top: 40px;
+    border-bottom: 1px solid #717171;
+    padding: 40px;
+    width: 100%;
+    
+    h3{
+        color: #e60026;
+        font-family: "texts";
+        text-shadow: 0 0 10px #e60026;
+        margin-bottom: 10px;
+    }
+    h1{
+        font-family: "BannerName";
+        font-size: 70px;
+        letter-spacing: 3px;
+        color: white;
+    }
+    p{
+        color: #adadad;
+        font-family: 'buttons';
+        font-size: 13px;
+    }
+}
+
+.drums{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    margin:30px;
+    grid-gap: 30px;
+    
+
+    .cards{
+        background-color: #161616;
+        border: 1px solid transparent;
+        border-top: 4px solid transparent;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: start;
+        flex-direction: column;
+        padding: 20px;
+        transition: all 0.3s ease-in-out;
+        border: 1px solid transparent;
+
+        h1{
+            font-family: 'buttons';
+            color: #868686;
+        }
+        p{
+            color: white;
+            font-weight: 800;
+            font-family: 'BannerName';
+            font-size: 30px;
+            letter-spacing: 3px;
+        }
+        span{
+            color: #868686;
+            font-weight: 600;
+            font-family: 'texts';
+        }
+    }
+    .cards:hover{
+        border: 1px solid #e60026;
+    }
+}
+
+@media (max-width: 1200px) {
+    .AmpTuningTitles,
+    .DrumSetUpTitles {
+        padding: 30px;
+
+        h1 {
+            font-size: 56px;
+        }
+    }
+
+    .drums {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: minmax(200px, auto);
+        margin: 25px;
+        gap: 24px;
+    }
+
+    .ampTuning {
+        margin: 15px;
+    }
+
+    .names {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 1020px) {
+    .AmpTuningTitles,
+    .DrumSetUpTitles {
+        padding: 25px 20px;
+        margin-top: 25px;
+
+        h1 {
+            font-size: 46px;
+            letter-spacing: 2px;
+        }
+    }
+
+    .table {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .ampTuning {
+        height: calc(100% - 30px);
+        min-width: 0;
+        margin: 15px 0;
+    }
+
+    .tableHeaders th {
+        padding: 15px;
+        font-size: 12px;
+    }
+
+    .AmpTuning td,
+    .AmpTuning th {
+        padding: 10px 8px;
+    }
+
+    .names {
+        font-size: 22px;
+    }
+
+    .drums {
+        margin: 20px;
+        gap: 20px;
+
+        .cards {
+            padding: 18px;
+
+            p {
+                font-size: 26px;
+                letter-spacing: 2px;
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .AmpTuning,
+    .DrumSetUp {
+        padding: 5px;
+    }
+
+    .AmpTuningTitles,
+    .DrumSetUpTitles {
+        padding: 20px 15px;
+        margin-top: 15px;
+
+        h3 {
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 34px;
+            letter-spacing: 1.5px;
+        }
+
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .ampTuning {
+        width: calc(100% - 20px);
+        min-width: 0;
+        margin: 10px;
+    }
+
+    .tableHeaders th {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .AmpTuning td,
+    .AmpTuning th {
+        padding: 10px;
+    }
+
+    .names {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+    .numbers {
+        font-size: 14px;
+    }
+
+    .tip {
+        margin: 15px 10px;
+        font-size: 14px;
+    }
+
+    .drums {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        margin: 15px;
+        gap: 16px;
+
+        .cards {
+            padding: 18px 16px;
+            gap: 8px;
+
+            h1 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 22px;
+                letter-spacing: 1.5px;
+            }
+
+            span {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+        }
+    }
+}
+@media (max-width: 500px) {
+    .ampTuning {
+        width: calc(100% - 10px);
+        min-width: 0;
+        margin: 4px;
+        border-radius: 6px;
+    }
+
+    .tableHeaders th {
+        padding: 8px 2px;
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .AmpTuning td,
+    .AmpTuning th {
+        padding: 8px 2px;
+    }
+
+    .names {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .numbers {
+        font-size: 10px;
+    }
+}
