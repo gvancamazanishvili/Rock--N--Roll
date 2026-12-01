@@ -68,6 +68,63 @@
     transform: scale(1.08);
 }
 
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Base animation state for Left Side */
+.RockHistoryBanner .timeName,
+.RockHistoryBanner .poster-title .line,
+.RockHistoryBanner .bannertext {
+    opacity: 0;
+    animation: slideInLeft 0.6s ease-out forwards;
+}
+
+/* Make sure spans behave as blocks so translateX works cleanly */
+.RockHistoryBanner .poster-title .line,
+.RockHistoryBanner .right-title .rightlines {
+    display: block;
+}
+
+/* Left Side Staggered Delays */
+.RockHistoryBanner .timeName { animation-delay: 0.1s; }
+.RockHistoryBanner .line-1   { animation-delay: 0.2s; }
+.RockHistoryBanner .line-2   { animation-delay: 0.3s; }
+.RockHistoryBanner .line-3   { animation-delay: 0.4s; }
+.RockHistoryBanner .line-4   { animation-delay: 0.5s; }
+.RockHistoryBanner .line-5   { animation-delay: 0.6s; }
+.RockHistoryBanner .bannertext { animation-delay: 0.75s; }
+
+/* Base animation state for Right Side */
+.RockHistoryBanner .right-title .rightlines,
+.RockHistoryBanner .rightchapter {
+    opacity: 0;
+    animation: slideInRight 0.6s ease-out forwards;
+}
+
+/* Right Side Staggered Delays */
+.RockHistoryBanner .rightline-1  { animation-delay: 0.35s; }
+.RockHistoryBanner .rightline-2  { animation-delay: 0.48s; }
+.RockHistoryBanner .rightline-3  { animation-delay: 0.61s; }
+.RockHistoryBanner .rightchapter { animation-delay: 0.75s; }
 
 /* right side of the Banner */
 

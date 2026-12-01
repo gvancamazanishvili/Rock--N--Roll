@@ -40,7 +40,36 @@
     }
 }
 
+/* Keep this if you already have slideInLeft in your CSS */
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1; 
+        transform: translateX(0);
+    }
+}
 
+.BandVaultBanner .vault-eyebrow,
+.BandVaultBanner .vault-title,
+.BandVaultBanner .vault-subtitle {
+    opacity: 0;
+    animation: slideInLeft 0.7s ease-out forwards;
+}
+
+.BandVaultBanner .vault-eyebrow {
+    animation-delay: 0.1s;
+}
+
+.BandVaultBanner .vault-title {
+    animation-delay: 0.25s;
+}
+
+.BandVaultBanner .vault-subtitle {
+    animation-delay: 0.4s;
+}
 
 /* Band grids */
 .band-cards{

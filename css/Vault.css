@@ -9,6 +9,8 @@
 
 .ThePageName span{
     color: #e60026;
+    margin-left: 140px;
+    font-size: 150px;
 }
 
 
@@ -136,16 +138,16 @@
     .guitar7 {
         grid-column: span 2;
     }
-
+    
     .rareGuitars {
         grid-template-columns: 1fr 1fr;
         padding: 14px;
     }
-
+    
     .textContentVault {
         padding: 12px;
     }
-
+    
     .textContentVault h1 {
         font-size: 22px;
         letter-spacing: 2px;
@@ -164,7 +166,7 @@
         grid-auto-rows: auto;
         gap: 16px;
     }
-
+    
     .guitar1,
     .guitar2,
     .guitar3,
@@ -205,5 +207,9 @@
     .ThePageName{
         font-size: 80px;
         line-height: 40px;
+    }
+    .ThePageName span{
+        margin-left: 60px;
+        font-size: 100px;
     }
 }   

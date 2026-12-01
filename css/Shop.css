@@ -42,6 +42,46 @@
     transition: text-shadow 0.3s ease, color 0.3s ease;
 }
 
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.shoppingBanner .left h3,
+.shoppingBanner .left h1 {
+    opacity: 0;
+    animation: slideInLeft 0.7s ease-out forwards;
+}
+
+.shoppingBanner .left h3 {
+    animation-delay: 0.1s;
+}
+
+.shoppingBanner .left h1 {
+    animation-delay: 0.25s;
+}
+
+.shoppingBanner .right p {
+    opacity: 0;
+    animation: slideInRight 0.7s ease-out 0.4s forwards;
+}
 .right{ 
     display: flex;
     justify-content: flex-end;
