@@ -239,16 +239,16 @@
 .shoppingCategory h3{
     color: #e60026;
     font-family: 'texts';
-    font-weight: 400;
+    font-weight: 600;
     margin-bottom: 4px;
 }
 
 .shoppingCategory h1{
-    font-weight: 500;
+    font-weight: 600;
     color: white;
     font-family: 'bannerName';
-    font-size: 50px;
-    letter-spacing: 5px;
+    font-size: 80px;
+    letter-spacing: 1px;
 }
 
 .shopLink{
