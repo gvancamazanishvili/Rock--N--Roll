@@ -73,24 +73,22 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-rows: 600px;
-}
+    .right {
+        background-image: url('../assets/images/ampBanner.jpg');
+        background-position: center;
+        background-size: cover;
+        position: relative;
+        transition: all 0.3s ease-in-out;
+        overflow: hidden;
 
-.right{
-    background-image: url('../assets/images/ampBanner.jpg');
-    background-position: bottom;
-    background-position: center;
-    background-size: cover;
-    position: relative;
-    transition: all 0.3s ease-in-out;
-    overflow: hidden;
-    
-    .Circle{
+    .Circle {
         display: flex;
         justify-content: center;
         align-items: center;
         margin-top: 30px;
     }
-    .BigCircle{
+
+    .BigCircle {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -99,8 +97,9 @@
         border: 2px solid #e60026;
         border-radius: 50%;
         transition: all 0.3s ease-in-out;
-    }    
-    .smallCircle{
+    }
+
+    .smallCircle {
         width: 300px;
         height: 300px;
         border: 2px solid #e60026;
@@ -108,28 +107,52 @@
         transition: all 0.3s ease-in-out;
     }
 
-    .target{
+    .target {
         position: relative;
-        display: flex;
-        align-items: center;
-        top: 50%;
-        .X{
-            width: 600px;
-            height: auto;
-            border: 1px solid #e60026;
+        width: 100%;
+        height: 100%;
+
+        .X,
+        .Y {
             position: absolute;
-            right: -150px;
+            top: 50%;
+            left: 50%;
+            width: 600px;
+            height: 0;
+            border-top: 1px solid #e60026;
+            transition: all 0.3s ease-in-out;
         }
-        .Y{
-            width: 600px;
-            height: auto;
-            border: 1px solid #e60026;
-            position: absolute;
-            transform: rotate(90deg);
-            right: -50%;
+
+        .X {
+            transform: translate(-50%, -50%);
+        }
+
+        .Y {
+            transform: translate(-50%, -50%) rotate(90deg);
         }
     }
-    
+}
+}
+
+
+.right:hover {
+    .BigCircle {
+        transform: scale(0.9);
+    }
+
+    .smallCircle {
+        transform: scale(0.7);
+    }
+
+    .target .X {
+        width: 1000px;
+        transform: translate(-50%, -50%);
+    }
+
+    .target .Y {
+        width: 1000px;
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
 }
 .inputLevel{
     background-color: #080808;
@@ -156,15 +179,6 @@
         font-family: 'BannerName';
 
     }
-}
-.right:hover{
-    .BigCircle{
-        transform: scale(1.1);
-    }
-    .smallCircle{
-        transform: scale(0.8);
-    }
-    
 }
 
 /* Banner media */
